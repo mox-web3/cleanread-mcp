@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "krixdev-cleanread-mcp"
+        "github:mox-web3/cleanread-mcp"
       ],
       "env": {
         "CLEANREAD_API_KEY": "${CLEANREAD_API_KEY}"

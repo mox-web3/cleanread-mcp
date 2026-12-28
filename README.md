@@ -18,7 +18,7 @@ Official MCP server for **CleanRead API** ? turn any public URL into clean Markd
   "mcpServers": {
     "cleanread": {
       "command": "npx",
-      "args": ["-y", "krixdev-cleanread-mcp"],
+      "args": ["-y", "github:mox-web3/cleanread-mcp"],
       "env": {
         "CLEANREAD_API_KEY": "YOUR_API_MARKET_KEY"
       }
