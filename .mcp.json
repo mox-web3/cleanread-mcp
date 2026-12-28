@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cleanread": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:mox-web3/cleanread-mcp"
+      ],
+      "env": {
+        "CLEANREAD_API_KEY": "YOUR_API_MARKET_KEY"
+      }
+    }
+  }
+}
