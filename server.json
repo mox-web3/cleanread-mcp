@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mox-web3/cleanread-mcp",
+  "description": "Turn URLs into clean Markdown and heading-aware RAG chunks via CleanRead API.",
+  "repository": {
+    "url": "https://github.com/mox-web3/cleanread-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "krixdev-cleanread-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CLEANREAD_API_KEY",
+          "description": "API.market key for CleanRead API (300 free units, no card)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
